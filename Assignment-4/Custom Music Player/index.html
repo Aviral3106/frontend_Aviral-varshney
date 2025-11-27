@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beautiful Hindi Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player-container">
+  <h1>Hindi Music Player</h1>
+
+  <div class="player">
+    <!-- Album Art -->
+    <div class="album-art">
+      <img id="album-art" src="https://via.placeholder.com/150" alt="Album">
+    </div>
+
+    <!-- Track Info -->
+    <div class="track-info">
+      <h2 id="track-title">Select a track</h2>
+      <p id="track-artist"></p>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="audio"></audio>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="prev">&#9664;&#9664;</button>
+      <button id="play">&#9654;</button>
+      <button id="next">&#9654;&#9654;</button>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-container">
+      <span id="current-time">0:00</span>
+      <input type="range" id="progress" value="0" min="0" max="100">
+      <span id="duration">0:00</span>
+    </div>
+
+    <!-- Playlist -->
+    <div class="playlist">
+      <ul id="playlist"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
